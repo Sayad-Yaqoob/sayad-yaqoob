@@ -3,7 +3,7 @@ Hi, I'm Sayad Yaqoob
 I am interested in deep learning, computer vision, and applied machine learning.  
 Currently building academic projects focused on model implementation, evaluation, and comparative analysis.
 
-I am continuously improving my skills in:
+Working and improving my skills in:
 - Python
 - C++
 - TensorFlow
@@ -12,6 +12,8 @@ I am continuously improving my skills in:
 - Machine Learning
 - NLP
 - Computer Vision
+- Agentic AI
+- 
 
 I am particularly interested in contributing to both research-oriented and development-focused projects within collaborative learning environments
 
