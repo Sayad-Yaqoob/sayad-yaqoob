@@ -17,4 +17,4 @@ Working and improving my skills in:
 
 I am particularly interested in contributing to both research-oriented and development-focused projects within collaborative learning environments
 
-📫 Contact: sayadyaqoob9@email.com
+📫 Contact: sayadyaqoob9@gmail.com
