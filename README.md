@@ -13,7 +13,7 @@ Working and improving my skills in:
 - NLP
 - Computer Vision
 - Agentic AI
-- 
+  
 
 I am particularly interested in contributing to both research-oriented and development-focused projects within collaborative learning environments
 
